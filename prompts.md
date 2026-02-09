@@ -275,3 +275,12 @@ quotes-store.ts
 +3
 -7
 
+# 7
+Update this to the latest version of sveltekit along with all the dependencies. Also check shadcn-svelte for new versions of the components used.
+
+
+# 8
+Can you build and run it and verifying the features work in a browser?
+
+# 9
+
